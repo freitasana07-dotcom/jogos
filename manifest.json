@@ -1,16 +1,16 @@
 {
-  "slug": "meu-jogo",
-  "title": "Nome do meu jogo",
-  "author": "Seu nome",
-  "authorClass": "Sua turma",
-  "discipline": "Matemática",
-  "grades": ["6º", "7º"],
-  "tags": ["palavra-chave", "outra-palavra"],
-  "description": "Uma frase curta que explica o que o jogo ensina.",
-  "instructions": "Como jogar, em uma ou duas frases.",
-  "duration": 5,
+  "slug": "biotermo",
+  "title": "BioTermo",
+  "author": "Az",
+  "authorClass": "9B",
+  "discipline": "Ciências",
+  "grades": ["6º ano", "7º ano", "8º ano", "9º ano"],
+  "tags": ["ciências", "planetas", "corpo humano", "ecologia", "palavras", "revisão"],
+  "description": "Descubra palavras de Ciências sobre planetas, corpo humano, animais e ecologia usando dicas de cores no laboratório.",
+  "instructions": "Leia a dica do tema e digite ou clique nas letras para adivinhar a palavra em até 6 tentativas. Azul significa letra certa no lugar certo, roxo significa que a letra existe na palavra em outro lugar e cinza significa que a letra não existe na palavra.",
+  "duration": "3 min",
   "version": "1.0.0",
   "entry": "index.html",
   "cover": "cover.svg",
-  "createdAt": "2026-11-02"
+  "createdAt": "2026-11-27"
 }
